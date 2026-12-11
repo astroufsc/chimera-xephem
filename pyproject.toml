@@ -4,6 +4,7 @@ version = "0.1.0"
 description = "Chimera controller integrating XEphem via FIFOs"
 license = "GPL-2.0-or-later"
 authors = [
+    { name = "Paulo Henrique Silva", email = "ph.silva@gmail.com" },
     { name = "William Schoenell", email = "wschoenell@gmail.com" },
 ]
 readme = "README.md"
@@ -28,6 +29,18 @@ select = ["N", "I", "UP", "F"]
 
 [tool.ruff.lint.flake8-copyright]
 notice-rgx = "(?i)# SPDX-FileCopyrightText:\\s\\d{4}(-(\\d{4}|present))*"
+
+[tool.uv]
+dev-dependencies = [
+    "pre-commit>=4.1.0",
+    "pytest>=8.3.3",
+    "pytest-cov>=6.0.0",
+    "ruff>=0.9.4",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "--import-mode=importlib"
 
 [tool.uv.sources]
 chimera = { git = "https://github.com/astroufsc/chimera.git" }

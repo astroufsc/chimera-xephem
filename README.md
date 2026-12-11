@@ -29,6 +29,7 @@ controllers:
       type: XEphem
       telescope: /Telescope/0
       fifo_dir: /usr/local/share/xephem/fifos
+      position_update_frequency: 0  # Hz; 0 = update the marker only after slews
 ```
 
 
